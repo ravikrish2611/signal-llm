@@ -6,3 +6,5 @@ runs/
 *.json*
 __pycache__/
 .DS_Store
+SignalTorch/
+old/
